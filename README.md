@@ -40,3 +40,13 @@ Next install ```ipykernel``` by command - ```uv add ipykernel```. This is a Kern
 
 ## Next create a file with .ipynb extension for using it as Jupiter Notebook.
 Here my file name is `1-langchainintro.ipynb`. 
+
+
+
+### CONCEPT BUILDING
+
+## 1. Types of Messages - 
+- There are different types of messages like **System Message**, **User Message**, **AI Message**, **Chat Message**, **Function Call Message**, **Function Response Message**.
+- They are used to communicate with the Large Language Models.
+
+

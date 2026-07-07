@@ -46,7 +46,13 @@ Here my file name is `1-langchainintro.ipynb`.
 ### CONCEPT BUILDING
 
 ## 1. Types of Messages - 
-- There are different types of messages like **System Message**, **User Message**, **AI Message**, **Chat Message**, **Function Call Message**, **Function Response Message**.
+- Basically there are 3 types of messages viz., **Human Message**, **AI Message** and **System Message**.
+- There are also other different types of messages inlcuding the above mentioned types. They are **System Message**, **User Message**, **AI Message**, **Chat Message**, **Function Call Message**, **Function Response Message**.
 - They are used to communicate with the Large Language Models.
 
 
+- **Human Message**: When a user sends a message (or asks a question) to the LLM. Naturally occurs through ```model.invoke("user message)``` method.
+
+- **AI Response / AI Message**: When the LLM responds to the user's message.
+
+- **System Message**: When a system message (or instruction or context) is sent to the LLM. The system tells the LLM how it should behave.
